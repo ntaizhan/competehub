@@ -1,8 +1,8 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import {
-  AwaitedReactNode,
   JSXElementConstructor,
   Key,
   ReactElement,
@@ -26,11 +26,11 @@ export default function Home() {
             Your Gateway to High School Excellence
           </p>
 
-          <a href="/">
+          <Link href="/">
             <button className="mx-auto lg:mx-0 bg-[#393E46] hover:bg-[#525966] text-[#EEEEEE] font-extrabold rounded my-2 md:my-6 py-4 px-8 shadow-lg w-48">
               Explore
             </button>
-          </a>
+          </Link>
         </div>
       </div>
       <section className="bg-[#393E46] border-b py-8">

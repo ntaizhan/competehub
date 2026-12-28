@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import {
-  AwaitedReactNode,
   JSXElementConstructor,
   Key,
   ReactElement,
@@ -60,7 +59,6 @@ export default function Home() {
                   | ReactElement<any, string | JSXElementConstructor<any>>
                   | Iterable<ReactNode>
                   | ReactPortal
-                  | Promise<AwaitedReactNode>
                   | null
                   | undefined;
               };
@@ -72,7 +70,7 @@ export default function Home() {
                   className="flex flex-col items-center space-x-4 m-4"
                 >
                   <a
-                    href={`${competition.id}`}
+                    href={String(competition.id)}
                     className="flex flex-col items-center border bg-[#393E46] rounded-lg shadow md:flex-row md:max-w-xl  border-[#393E46] hover:[#525966]"
                   >
                     <img

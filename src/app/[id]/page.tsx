@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { use, useEffect, useState } from "react";
 
 import getDocument from "@/firebase/firestore/getDocument";
 import { setDoc } from "firebase/firestore";
@@ -8,16 +8,17 @@ import { setDoc } from "firebase/firestore";
 export default function Page({
   params,
 }: {
-  params: {
+  params: Promise<{
     id: string;
-  };
+  }>;
 }) {
-  const [comp, setComp] = useState({});
+  const { id } = use(params);
+  const [comp, setComp] = useState<any>({});
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
 
   async function getDoc() {
-    let doc = await getDocument("competetions", params.id);
+    let doc = await getDocument("competetions", id);
     if (doc != 0) {
       doc = doc.data();
       setComp(doc);
