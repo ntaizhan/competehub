@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import Link from "next/link";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -20,7 +21,7 @@ export default function RootLayout({
         <div>
           <nav className="flex items-center bg-[#00ADB5] justify-between flex-wrap  p-6">
             <div className="flex items-center flex-shrink-0 text-white mr-6">
-              <a
+              <Link
                 href="/"
                 className="flex items-center flex-shrink-0 text-white mr-6 "
               >
@@ -36,7 +37,7 @@ export default function RootLayout({
                 <span className="font-semibold text-xl tracking-tight">
                   CompeteHub
                 </span>
-              </a>
+              </Link>
             </div>
             <div className="block lg:hidden">
               <button className="flex items-center px-3 py-2 border rounded text-teal-200 border-teal-400 hover:text-white hover:border-white">
